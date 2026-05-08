@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.janobaf2'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    implementation 'org.projectlombok:lombok:1.18.46'
+        implementation 'io.projectreactor:reactor-core:3.8.5'
+    annotationProcessor('org.projectlombok:lombok:1.18.46')
+    implementation 'org.fusesource.jansi:jansi:2.4.0'
+    implementation 'org.apache.logging.log4j:log4j-api:3.0.0-alpha1'
+    implementation 'org.apache.logging.log4j:log4j-core:3.0.0-alpha1'
+    implementation 'org.apache.logging.log4j:log4j-slf4j2-impl:3.0.0-alpha1'
+}
+
+test {
+    useJUnitPlatform()
+}
