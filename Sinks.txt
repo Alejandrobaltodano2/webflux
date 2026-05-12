@@ -1,0 +1,18 @@
+Sinks:
+ - Definición 
+	Punto de entrada programatico para emitir señales a uno o mas suscriptores
+	Permite crear flujos reactivos manualmente
+	bridge entre código imperativo y programación reactiva
+	
+- Creación de Sinks
+	Sins.One<T>:
+ 		- Emite cero o un elemento
+		- Similiar a un Mono
+		- Útil para eventos únicos 
+	Sinks.Many <T>
+		- Emite Multiples elementos
+		- Similar a un Flux
+		- Diferentes Estrategis disponibles 
+			- Unicast un solo suscriptor
+			- multicast : multiples suscriptores
+			- replat: almacena y reproduce elementos nuevos para suscriptores

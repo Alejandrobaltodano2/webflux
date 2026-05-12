@@ -1,0 +1,17 @@
+¿Qué es Project Reactor?
+Es una librería basada en el paradigma  de programación reactiva para los JVM .
+Esta diseñada para manejar flujos de datos asíncronos y no bloqueantes de manera eficiente
+
+Mono
+Representa un único valor  , se usa para operaciones que devuelven 0 a 1 resultado equivalente a Optinal<Y>
+Ejemplo -> Un único usuario buscado por ID
+
+Flux 
+Representa una secuencia de multiples valores 0 a N , se usa parra streams de datos o colecciones asíncronas Equivalente a List<T>
+Ejemplo -> Un listado de usuarios de una base de datos
+
+Pipeline
+Es una operaciones que ocurren en una Stream
+
+FlatMap
+Para combinar 2 flujos 
